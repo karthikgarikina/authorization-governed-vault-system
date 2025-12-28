@@ -1,0 +1,8 @@
+services:
+  blockchain:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    container_name: secure-vault-system
+    ports:
+      - "8545:8545"
